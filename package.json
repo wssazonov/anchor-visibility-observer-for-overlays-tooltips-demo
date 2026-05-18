@@ -1,0 +1,17 @@
+{
+  "name": "anchor-visibility-observer-for-overlays-tooltips-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo playground for anchor-visibility-observer-for-overlays-tooltips.",
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p public && esbuild src/app.js --bundle --format=esm --outfile=public/main.js && cp src/index.html src/styles.css public/",
+    "dev": "npm run build && python3 -m http.server 4173 -d public"
+  },
+  "dependencies": {
+    "anchor-visibility-observer-for-overlays-tooltips": "git+https://github.com/wssazonov/anchor-visibility-observer-for-overlays-tooltips.git#main"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.4"
+  }
+}
